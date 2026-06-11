@@ -1,0 +1,9 @@
+# 1. Ignore the heavy external packages folder
+node_modules/
+
+# 2. Ignore environment variables / secrets files
+.env
+
+# 3. ONLY ignore a JSON file if it contains private keys/secrets!
+# (Replace 'secrets.json' with your specific private file name)
+secrets.json
